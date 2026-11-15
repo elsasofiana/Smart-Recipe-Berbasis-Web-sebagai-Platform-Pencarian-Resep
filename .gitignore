@@ -1,0 +1,10 @@
+# Konfigurasi lokal dan kredensial database
+.env
+/config/database.php
+
+# Dependensi dan file sementara
+/vendor/
+/test-koneksi.php
+*.log
+.DS_Store
+Thumbs.db
