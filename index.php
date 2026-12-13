@@ -44,8 +44,10 @@ include __DIR__ . '/includes/header.php';
                 <div class="hero-spark hero-spark--one">✳</div>
                 <div class="hero-spark hero-spark--two">✦</div>
                 <div class="hero-food-frame">
-                    <img src="<?= e($heroImage ?: $heroIllustration) ?>" alt="Ide makanan dari Smart Recipe">
-                </div>
+                 <img class="hero-team-photo"
+                  src="assets/images/chef-elsa-dian.jpeg"
+                  alt="Ilustrasi Chef Dian dan Elsa">
+            </div>
                 <span class="leaf leaf--one">❧</span>
                 <span class="leaf leaf--two">❧</span>
             </div>
